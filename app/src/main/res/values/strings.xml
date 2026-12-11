@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Club Sportiv</string>
+    <string-array name="sports">
+        <item>Fitness</item>
+        <item>Box</item>
+        <item>Înot</item>
+        <item>Tenis</item>
+        <item>Yoga</item>
+    </string-array>
+    <string-array name="sports_filter">
+        <item>Toate</item>
+        <item>Fitness</item>
+        <item>Box</item>
+        <item>Înot</item>
+        <item>Tenis</item>
+        <item>Yoga</item>
+    </string-array>
+</resources>
